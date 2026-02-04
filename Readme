@@ -1,0 +1,16 @@
+# Robotics Dev Dotfiles
+
+Personal robotics development environment.
+
+## Includes
+- ROS 2 Jazzy environment
+- Isaac Sim integration
+- Docker helpers
+- Byobu automation
+- Minimal Vim config
+
+## Setup
+```bash
+git clone <your-repo-url>
+cd robotics-dotfiles
+source bash/robotics_env.sh
